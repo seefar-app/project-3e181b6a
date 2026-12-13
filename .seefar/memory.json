@@ -1,0 +1,1020 @@
+{
+  "version": 2,
+  "architecture": {
+    "framework": "Expo (React Native)",
+    "sdkVersion": "~57.0.28",
+    "navigation": "tabs",
+    "styling": "NativeWind (Tailwind CSS)",
+    "stateManagement": "Zustand + React Query"
+  },
+  "files": {
+    "app.json": {
+      "description": "json file",
+      "hash": "4e2f6d18551979e423e849ffc73f385de4afe9eb",
+      "describedHash": "4e2f6d18551979e423e849ffc73f385de4afe9eb",
+      "analyzedHash": "4e2f6d18551979e423e849ffc73f385de4afe9eb",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.065Z"
+    },
+    "app/_layout.tsx": {
+      "description": "Root layout: sets up providers, initializes auth/lang/store data, and redirects users between auth and tabs based on login state.",
+      "hash": "5550ff7171e26ed84ac11727cb2eca9766f5b2cd",
+      "describedHash": "5550ff7171e26ed84ac11727cb2eca9766f5b2cd",
+      "analyzedHash": "5550ff7171e26ed84ac11727cb2eca9766f5b2cd",
+      "source": "llm",
+      "exports": [
+        "RootLayout"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(auth)/_layout.tsx": {
+      "description": "Stack layout for the authentication route group, hiding headers and applying the theme background.",
+      "hash": "0a36a56676ce20f781caa01c33f6e73c0eba0c9d",
+      "describedHash": "0a36a56676ce20f781caa01c33f6e73c0eba0c9d",
+      "analyzedHash": "0a36a56676ce20f781caa01c33f6e73c0eba0c9d",
+      "source": "llm",
+      "exports": [
+        "AuthLayout"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(auth)/login.tsx": {
+      "description": "Login screen offering phone OTP or email/password sign-in and redirecting to tabs on success.",
+      "hash": "9abc6d7180c72029d126149a11035d74baa3c9e5",
+      "describedHash": "9abc6d7180c72029d126149a11035d74baa3c9e5",
+      "analyzedHash": "9abc6d7180c72029d126149a11035d74baa3c9e5",
+      "source": "llm",
+      "exports": [
+        "Login"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "+213 5XX XX XX XX",
+        "123456",
+        "yasmine@salon.dz",
+        "Demo: 0550 12 34 56 (client) · 0661 23 45 67 (propriétaire)…"
+      ],
+      "route": "/login",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(auth)/signup.tsx": {
+      "description": "Signup screen collecting name, phone, OTP, role and wilaya to create a new account.",
+      "hash": "b4a992631f56dde915beffa10fc7b12134bd9f69",
+      "describedHash": "b4a992631f56dde915beffa10fc7b12134bd9f69",
+      "analyzedHash": "b4a992631f56dde915beffa10fc7b12134bd9f69",
+      "source": "llm",
+      "exports": [
+        "Signup"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "+213 5XX XX XX XX",
+        "Wilaya",
+        "123456"
+      ],
+      "route": "/signup",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(tabs)/_layout.tsx": {
+      "description": "Bottom tab navigator defining the Home, Bookings, Schedule and Profile tabs with a pending-booking badge.",
+      "hash": "e0c19b6fdc9ae8b36b01b15f72d9fef533472448",
+      "describedHash": "e0c19b6fdc9ae8b36b01b15f72d9fef533472448",
+      "analyzedHash": "e0c19b6fdc9ae8b36b01b15f72d9fef533472448",
+      "source": "llm",
+      "exports": [
+        "TabsLayout"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(tabs)/bookings.tsx": {
+      "description": "Bookings tab listing the user's or owner's upcoming and past bookings with pull-to-refresh.",
+      "hash": "14450272b9d1ffad8d779cacbba1bac4a21164ed",
+      "describedHash": "14450272b9d1ffad8d779cacbba1bac4a21164ed",
+      "analyzedHash": "14450272b9d1ffad8d779cacbba1bac4a21164ed",
+      "source": "llm",
+      "exports": [
+        "Bookings"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": "/bookings",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(tabs)/index.tsx": {
+      "description": "Home tab showing search, wilaya filter, next appointment, quick actions, and centers or bookings by role.",
+      "hash": "6cc5f7b5a6dbf20f224d16bc3fc24e000ce9f155",
+      "describedHash": "6cc5f7b5a6dbf20f224d16bc3fc24e000ce9f155",
+      "analyzedHash": "6cc5f7b5a6dbf20f224d16bc3fc24e000ce9f155",
+      "source": "llm",
+      "exports": [
+        "Home"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": "/",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(tabs)/profile.tsx": {
+      "description": "Profile tab with user info, language selection, settings rows and logout-related actions.",
+      "hash": "4b7919314b130a10af2eb932f86b29775f0f70cd",
+      "describedHash": "4b7919314b130a10af2eb932f86b29775f0f70cd",
+      "analyzedHash": "4b7919314b130a10af2eb932f86b29775f0f70cd",
+      "source": "llm",
+      "exports": [
+        "Profile"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Push",
+        "SMS",
+        "Supprimer le compte"
+      ],
+      "route": "/profile",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/(tabs)/schedule.tsx": {
+      "description": "Schedule tab for owners to view daily bookings, block time ranges, close dates and add walk-ins.",
+      "hash": "bac3859fca375ea268a7d416f60eb0f87c96b3b8",
+      "describedHash": "bac3859fca375ea268a7d416f60eb0f87c96b3b8",
+      "analyzedHash": "bac3859fca375ea268a7d416f60eb0f87c96b3b8",
+      "source": "llm",
+      "exports": [
+        "Schedule"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "12:00",
+        "13:00"
+      ],
+      "route": "/schedule",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/booking/[id].tsx": {
+      "description": "Booking detail screen showing status, timeline, and actions to reschedule, cancel, update status or review.",
+      "hash": "41d264ec35da6b80621bb6365dc17b30e5a33bb9",
+      "describedHash": "41d264ec35da6b80621bb6365dc17b30e5a33bb9",
+      "analyzedHash": "41d264ec35da6b80621bb6365dc17b30e5a33bb9",
+      "source": "llm",
+      "exports": [
+        "BookingDetail"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": "/booking/[id]",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/center/[id].tsx": {
+      "description": "Center detail screen with parallax header, services, specialists, reviews, and booking slot selection.",
+      "hash": "37fa8e78c53238f1da65d9d029be3fa7e80d6a9c",
+      "describedHash": "37fa8e78c53238f1da65d9d029be3fa7e80d6a9c",
+      "analyzedHash": "37fa8e78c53238f1da65d9d029be3fa7e80d6a9c",
+      "source": "llm",
+      "exports": [
+        "CenterDetail"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "min",
+        "min ·"
+      ],
+      "route": "/center/[id]",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/index.tsx": {
+      "description": "Splash screen with animated branding, language picker, and redirect to tabs when authenticated.",
+      "hash": "b17dc24019926412801c4d50df3cc29197a4d306",
+      "describedHash": "b17dc24019926412801c4d50df3cc29197a4d306",
+      "analyzedHash": "b17dc24019926412801c4d50df3cc29197a4d306",
+      "source": "llm",
+      "exports": [
+        "Splash"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Jamalik"
+      ],
+      "route": "/",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "app/services.tsx": {
+      "description": "Owner screen to list, add, edit and archive the center's services with price, duration and category.",
+      "hash": "6981a55a27f53beea4fe5dae706acca5030c879a",
+      "describedHash": "6981a55a27f53beea4fe5dae706acca5030c879a",
+      "analyzedHash": "6981a55a27f53beea4fe5dae706acca5030c879a",
+      "source": "llm",
+      "exports": [
+        "ServicesScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "min"
+      ],
+      "route": "/services",
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "assets/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.382Z"
+    },
+    "assets/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.383Z"
+    },
+    "assets/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.384Z"
+    },
+    "assets/images/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.385Z"
+    },
+    "assets/images/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.386Z"
+    },
+    "assets/images/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.387Z"
+    },
+    "assets/images/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.388Z"
+    },
+    "assets/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.389Z"
+    },
+    "assets/splash.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.389Z"
+    },
+    "components/motion/FadeIn.tsx": {
+      "description": "Reusable wrapper component that fades and slides its children in on mount.",
+      "hash": "01169410f13f1d0a2e30cd598c397b65fdfc21ba",
+      "describedHash": "01169410f13f1d0a2e30cd598c397b65fdfc21ba",
+      "analyzedHash": "01169410f13f1d0a2e30cd598c397b65fdfc21ba",
+      "source": "llm",
+      "exports": [
+        "FadeIn"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/motion/ParallaxHeader.tsx": {
+      "description": "Provides a scroll-driven parallax header container and the useScrollY hook for tracking scroll.",
+      "hash": "90e9241e774d34d21f78a2d8483e994a14411435",
+      "describedHash": "90e9241e774d34d21f78a2d8483e994a14411435",
+      "analyzedHash": "90e9241e774d34d21f78a2d8483e994a14411435",
+      "source": "llm",
+      "exports": [
+        "useScrollY",
+        "ParallaxHeader"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/motion/PressableScale.tsx": {
+      "description": "Pressable wrapper that scales down on press with optional haptic feedback.",
+      "hash": "2dff5561b4477255496df1c4c318803ed9cd80ac",
+      "describedHash": "2dff5561b4477255496df1c4c318803ed9cd80ac",
+      "analyzedHash": "2dff5561b4477255496df1c4c318803ed9cd80ac",
+      "source": "llm",
+      "exports": [
+        "PressableScale"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/motion/useCountUp.ts": {
+      "description": "Hook that animates a number from zero to a target value over a duration.",
+      "hash": "09712ab0592b29001eb461d4b3fdc1abc360546b",
+      "describedHash": "09712ab0592b29001eb461d4b3fdc1abc360546b",
+      "analyzedHash": "09712ab0592b29001eb461d4b3fdc1abc360546b",
+      "source": "llm",
+      "exports": [
+        "useCountUp"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/BookingRow.tsx": {
+      "description": "Card row summarizing a booking's customer or center, services, date and time.",
+      "hash": "b3c9a98a5ef5e5abdb1a26d7038243b640a3061b",
+      "describedHash": "b3c9a98a5ef5e5abdb1a26d7038243b640a3061b",
+      "analyzedHash": "b3c9a98a5ef5e5abdb1a26d7038243b640a3061b",
+      "source": "llm",
+      "exports": [
+        "BookingRow"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/CenterRow.tsx": {
+      "description": "Card row showing a center's icon, name, category, wilaya, rating, price and favourite toggle.",
+      "hash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
+      "describedHash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
+      "analyzedHash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
+      "source": "llm",
+      "exports": [
+        "CenterRow"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "DZD"
+      ],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/DateStrip.tsx": {
+      "description": "Horizontal scrollable strip of date chips showing availability and closed days for selection.",
+      "hash": "5d0827e2fa5bbafe56cbb626690eb0e671942e82",
+      "describedHash": "5d0827e2fa5bbafe56cbb626690eb0e671942e82",
+      "analyzedHash": "5d0827e2fa5bbafe56cbb626690eb0e671942e82",
+      "source": "llm",
+      "exports": [
+        "DateStrip"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/NextAppointmentCard.tsx": {
+      "description": "Home-screen card showing the user's next booking with its center, or a prompt to book when none is upcoming.",
+      "hash": "06b29ddf58af6d23e823c818e7468a0424ff03cf",
+      "describedHash": "06b29ddf58af6d23e823c818e7468a0424ff03cf",
+      "analyzedHash": "06b29ddf58af6d23e823c818e7468a0424ff03cf",
+      "source": "llm",
+      "exports": [
+        "NextAppointmentCard"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/QuickActionsRow.tsx": {
+      "description": "Horizontal row of circular icon buttons for quick actions, each with a label and optional peach tint.",
+      "hash": "649d3c41ac852c098d132af91bfbbd52bdac097e",
+      "describedHash": "649d3c41ac852c098d132af91bfbbd52bdac097e",
+      "analyzedHash": "649d3c41ac852c098d132af91bfbbd52bdac097e",
+      "source": "llm",
+      "exports": [
+        "QuickActionsRow"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/ScoreRing.tsx": {
+      "description": "Animated circular progress ring that displays a value out of a total, with an optional caption.",
+      "hash": "c40088db846ba9f172b63369c38df6779c02213a",
+      "describedHash": "c40088db846ba9f172b63369c38df6779c02213a",
+      "analyzedHash": "c40088db846ba9f172b63369c38df6779c02213a",
+      "source": "llm",
+      "exports": [
+        "ScoreRing"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/StatusTimeline.tsx": {
+      "description": "Vertical timeline showing a booking's progress through its status flow, or a cancelled/no-show indicator.",
+      "hash": "c22b1cd6e057dc7a7e1a9105a6feb12bde45943e",
+      "describedHash": "c22b1cd6e057dc7a7e1a9105a6feb12bde45943e",
+      "analyzedHash": "c22b1cd6e057dc7a7e1a9105a6feb12bde45943e",
+      "source": "llm",
+      "exports": [
+        "StatusTimeline"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/TabBadge.tsx": {
+      "description": "Small count badge overlaid on a tab icon, hidden when the count is zero or below.",
+      "hash": "d5b849cd8843a84de1c9f9d7151bd67b7f5f9d87",
+      "describedHash": "d5b849cd8843a84de1c9f9d7151bd67b7f5f9d87",
+      "analyzedHash": "d5b849cd8843a84de1c9f9d7151bd67b7f5f9d87",
+      "source": "llm",
+      "exports": [
+        "TabBadge"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/shared/TimeSlotPills.tsx": {
+      "description": "Wrapping row of selectable time-slot pills, with booked slots disabled and struck through.",
+      "hash": "3ceea8326d5ae05d9f0b8214eebdab891a410915",
+      "describedHash": "3ceea8326d5ae05d9f0b8214eebdab891a410915",
+      "analyzedHash": "3ceea8326d5ae05d9f0b8214eebdab891a410915",
+      "source": "llm",
+      "exports": [
+        "TimeSlotPills"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Avatar.tsx": {
+      "description": "User avatar that shows a remote image or initials fallback, with an optional online indicator dot.",
+      "hash": "ac188ced9bb0dc8bea9077fd36451323fd375484",
+      "describedHash": "ac188ced9bb0dc8bea9077fd36451323fd375484",
+      "analyzedHash": "ac188ced9bb0dc8bea9077fd36451323fd375484",
+      "source": "llm",
+      "exports": [
+        "Avatar"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Badge.tsx": {
+      "description": "Exports StatusBadge, which colors a booking status label, and a generic Badge for custom label colors.",
+      "hash": "949c6f39ad19c11953d8428a90c36b920394d275",
+      "describedHash": "949c6f39ad19c11953d8428a90c36b920394d275",
+      "analyzedHash": "949c6f39ad19c11953d8428a90c36b920394d275",
+      "source": "llm",
+      "exports": [
+        "StatusBadge",
+        "Badge"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Button.tsx": {
+      "description": "Reusable pressable button with primary, secondary, outline, ghost, and destructive variants, plus loading and icon support.",
+      "hash": "75d1153492284c9815a96b40b370d7209e5e8c2d",
+      "describedHash": "75d1153492284c9815a96b40b370d7209e5e8c2d",
+      "analyzedHash": "75d1153492284c9815a96b40b370d7209e5e8c2d",
+      "source": "llm",
+      "exports": [
+        "Button"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Card.tsx": {
+      "description": "Themed card container that becomes pressable when given an onPress handler, with optional tinted background.",
+      "hash": "b117114e2ed0290604a2a10a1e407eac5f0819c0",
+      "describedHash": "b117114e2ed0290604a2a10a1e407eac5f0819c0",
+      "analyzedHash": "b117114e2ed0290604a2a10a1e407eac5f0819c0",
+      "source": "llm",
+      "exports": [
+        "Card"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/EmptyState.tsx": {
+      "description": "Centered placeholder with icon, title, optional description, and optional action button for empty lists.",
+      "hash": "55bbb8533a5e0dc9f17d908ea4ca8c348efbc8d4",
+      "describedHash": "55bbb8533a5e0dc9f17d908ea4ca8c348efbc8d4",
+      "analyzedHash": "55bbb8533a5e0dc9f17d908ea4ca8c348efbc8d4",
+      "source": "llm",
+      "exports": [
+        "EmptyState"
+      ],
+      "imports": [
+        "components/ui/Button"
+      ],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Input.tsx": {
+      "description": "Themed text input with label, error styling, optional leading icon, RTL support, and password visibility toggle.",
+      "hash": "486e3cc978d3a7fca9872d6727744b134af866c6",
+      "describedHash": "486e3cc978d3a7fca9872d6727744b134af866c6",
+      "analyzedHash": "486e3cc978d3a7fca9872d6727744b134af866c6",
+      "source": "llm",
+      "exports": [
+        "Input"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/Skeleton.tsx": {
+      "description": "Pulsing placeholder block for loading states, plus CardSkeleton, a preset card-shaped loading layout.",
+      "hash": "5dc9f60e35a1d8ae22616b4f8827210f1406bcde",
+      "describedHash": "5dc9f60e35a1d8ae22616b4f8827210f1406bcde",
+      "analyzedHash": "5dc9f60e35a1d8ae22616b4f8827210f1406bcde",
+      "source": "llm",
+      "exports": [
+        "Skeleton",
+        "CardSkeleton"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/ThemedText.tsx": {
+      "description": "Text component that applies theme colors based on a tone prop such as muted, primary, or error.",
+      "hash": "b4f35d1814e978cc453841345e9bc85de5bfff3f",
+      "describedHash": "b4f35d1814e978cc453841345e9bc85de5bfff3f",
+      "analyzedHash": "b4f35d1814e978cc453841345e9bc85de5bfff3f",
+      "source": "llm",
+      "exports": [
+        "ThemedText"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "components/ui/ThemedView.tsx": {
+      "description": "View component that sets the theme background, using the surface color when the surface prop is true.",
+      "hash": "b51293707eff54ac0578f2b363360231223d5c57",
+      "describedHash": "b51293707eff54ac0578f2b363360231223d5c57",
+      "analyzedHash": "b51293707eff54ac0578f2b363360231223d5c57",
+      "source": "llm",
+      "exports": [
+        "ThemedView"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "constants/Colors.ts": {
+      "description": "Defines light and dark theme color palettes, the ThemeColors type, and status color pairs for bookings.",
+      "hash": "fe5655a9e12200fe41b0d203b0eda5dff5784eff",
+      "describedHash": "fe5655a9e12200fe41b0d203b0eda5dff5784eff",
+      "analyzedHash": "fe5655a9e12200fe41b0d203b0eda5dff5784eff",
+      "source": "llm",
+      "exports": [
+        "Colors",
+        "statusColors"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "constants/i18n.ts": {
+      "description": "Holds French and other-language UI string dictionaries, translation helpers, category and status labels, and wilaya list.",
+      "hash": "1baff272da3972fdf8088512d48790b4f72da93c",
+      "describedHash": "1baff272da3972fdf8088512d48790b4f72da93c",
+      "analyzedHash": "1baff272da3972fdf8088512d48790b4f72da93c",
+      "source": "llm",
+      "exports": [
+        "dictionaries",
+        "translate",
+        "categoryLabels",
+        "statusLabels",
+        "WILAYAS"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "constants/mockData.ts": {
+      "description": "Provides mock users, centers, services, specialists, bookings, reviews, availability, favourites, and notifications for development.",
+      "hash": "900a44dc770f11f9a27d9e753a241a4e0e7b38e5",
+      "describedHash": "900a44dc770f11f9a27d9e753a241a4e0e7b38e5",
+      "analyzedHash": "900a44dc770f11f9a27d9e753a241a4e0e7b38e5",
+      "source": "llm",
+      "exports": [
+        "OWNER_ID",
+        "CUSTOMER_ID",
+        "mockUsers",
+        "mockCenters",
+        "mockServices",
+        "mockSpecialists",
+        "buildInitialBookings",
+        "mockReviews",
+        "buildInitialAvailability",
+        "mockFavourites",
+        "buildInitialNotifications"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "expo-env.d.ts": {
+      "description": "Auto-generated Expo TypeScript reference file; should not be edited.",
+      "hash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "describedHash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "analyzedHash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "hooks/useColorScheme.ts": {
+      "description": "Re-exports React Native's useColorScheme hook for use across the app.",
+      "hash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "describedHash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "analyzedHash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "source": "llm",
+      "exports": [
+        "useColorScheme"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "hooks/useTheme.ts": {
+      "description": "React hook returning the current theme colors and whether dark mode is active.",
+      "hash": "dea897144338ac9ac46dfadd7a66db224c3422ad",
+      "describedHash": "dea897144338ac9ac46dfadd7a66db224c3422ad",
+      "analyzedHash": "dea897144338ac9ac46dfadd7a66db224c3422ad",
+      "source": "llm",
+      "exports": [
+        "useTheme"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "package.json": {
+      "description": "json file",
+      "hash": "fd19596a94971262c3b6eedcf40789f56c106dab",
+      "describedHash": "fd19596a94971262c3b6eedcf40789f56c106dab",
+      "analyzedHash": "fd19596a94971262c3b6eedcf40789f56c106dab",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.514Z"
+    },
+    "store/useAuthStore.ts": {
+      "description": "Zustand store managing user authentication, OTP login, session persistence in SecureStore, and profile updates.",
+      "hash": "8cde0d10848da06415285d541648ca865badd453",
+      "describedHash": "8cde0d10848da06415285d541648ca865badd453",
+      "analyzedHash": "8cde0d10848da06415285d541648ca865badd453",
+      "source": "llm",
+      "exports": [
+        "useAuthStore"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "store/useLangStore.ts": {
+      "description": "Zustand store holding the app language, persisting it to AsyncStorage, and exposing a translation hook.",
+      "hash": "4dd8e3fca4819f0dc6bb172392afbead08f7a9c4",
+      "describedHash": "4dd8e3fca4819f0dc6bb172392afbead08f7a9c4",
+      "analyzedHash": "4dd8e3fca4819f0dc6bb172392afbead08f7a9c4",
+      "source": "llm",
+      "exports": [
+        "useLangStore",
+        "useT"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "store/useStore.ts": {
+      "description": "Zustand store holding centers, services, specialists, bookings, availability, reviews, and notifications, with booking actions.",
+      "hash": "de5949ad032f14c0db031ff095545c79f67b8f81",
+      "describedHash": "de5949ad032f14c0db031ff095545c79f67b8f81",
+      "analyzedHash": "de5949ad032f14c0db031ff095545c79f67b8f81",
+      "source": "llm",
+      "exports": [
+        "useStore"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "tsconfig.json": {
+      "description": "json file",
+      "hash": "7a8175ce5c7fdd541668ce05a350763b24edc8ec",
+      "describedHash": "7a8175ce5c7fdd541668ce05a350763b24edc8ec",
+      "analyzedHash": "7a8175ce5c7fdd541668ce05a350763b24edc8ec",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:40.549Z"
+    },
+    "types/index.ts": {
+      "description": "Shared TypeScript types and interfaces for users, centers, services, bookings, availability, and related domain entities.",
+      "hash": "0cceef3e51c2d8a2705e5d4d42c8a6d369b7405b",
+      "describedHash": "0cceef3e51c2d8a2705e5d4d42c8a6d369b7405b",
+      "analyzedHash": "0cceef3e51c2d8a2705e5d4d42c8a6d369b7405b",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    "utils/format.ts": {
+      "description": "Formatting and date/time helpers for DZD currency, ISO dates, time conversion, Algerian phone numbers, and reference codes.",
+      "hash": "624b32c44483bf8d30b1a8016c43cae8e7dd0d92",
+      "describedHash": "624b32c44483bf8d30b1a8016c43cae8e7dd0d92",
+      "analyzedHash": "624b32c44483bf8d30b1a8016c43cae8e7dd0d92",
+      "source": "llm",
+      "exports": [
+        "formatDZD",
+        "toISODate",
+        "todayISO",
+        "nextDays",
+        "dayLabel",
+        "longDate",
+        "isToday",
+        "timeToMinutes",
+        "minutesToTime",
+        "hoursUntil",
+        "normalizeDzPhone",
+        "isValidDzPhone",
+        "refCode"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:38:52.599Z"
+    }
+  },
+  "decisions": [],
+  "knownIssues": [],
+  "designTokens": {
+    "theme": "Soft Clinical Mint",
+    "style": "soft-clinical-mint",
+    "mood": "gentle, reassuring, airy, wellness",
+    "colors": {
+      "primary": "teal-400",
+      "secondary": "teal-50",
+      "accent": "orange-300",
+      "background": "white",
+      "primaryHex": "#2dd4bf",
+      "secondaryHex": "#f0fdfa",
+      "accentHex": "#fdba74",
+      "backgroundHex": "#ffffff",
+      "textHex": "#1f2937",
+      "accentUsage": "one-accent",
+      "tileColors": []
+    },
+    "gradients": [
+      "#5eead4",
+      "#2dd4bf"
+    ],
+    "archetypeId": "soft-clinical-mint",
+    "family": "care",
+    "canvasMode": "light",
+    "secondaryScreens": {
+      "detail": "Treatment / service detail: a soft tinted header block with a large icon, a white sheet with a price row, bullet benefits, and a mint primary pill; a calendar grid for booking.",
+      "list": "Lists are white rounded-3xl rows with a soft tinted icon circle, title, one-line description and a right-aligned price or time.",
+      "form": "Forms are airy: one input per row with hairline borders, mint focus ring, toggle rows for preferences, mint pill CTA.",
+      "onboarding": "White canvas, one soft mint blob with a large icon, light two-line headline, mint primary pill."
+    },
+    "skeleton": [
+      "header-greeting-bell",
+      "search-pill",
+      "next-appointment-card-tinted",
+      "quick-actions-row",
+      "score-card-with-ring",
+      "docked-tabs"
+    ],
+    "header": "greeting-avatar",
+    "hero": "none",
+    "navigation": {
+      "style": "docked-tabs",
+      "tabCount": 4,
+      "centerAction": null,
+      "labels": true
+    },
+    "surface": {
+      "canvas": "white",
+      "canvasHex": "#ffffff",
+      "card": "bg-white rounded-3xl border border-gray-100",
+      "cardHex": "#ffffff",
+      "radius": 24,
+      "shadow": "shadow-sm",
+      "border": "hairline gray-100",
+      "blur": false
+    },
+    "typography": {
+      "display": "text-2xl font-semibold",
+      "heading": "text-base font-semibold",
+      "body": "text-sm text-gray-500",
+      "label": "text-xs text-gray-400",
+      "fontStrategy": "system",
+      "notes": "Everything is light and small except one tinted appointment card. Generous vertical whitespace."
+    },
+    "imagery": "icon-only",
+    "avoid": [
+      "No saturated or dark colours; mint + white + soft peach only.",
+      "No stacked uppercase hero headline.",
+      "No photo hero; imagery is a single soft product photo at most."
+    ],
+    "motionTier": "calm",
+    "signatureMoment": "The booking card breathes in with a slow scale and fade; the time chips slide in as a row.",
+    "composition": {
+      "id": "archetype:soft-clinical-mint",
+      "name": "Soft Clinical Mint",
+      "layoutId": "archetype",
+      "interactionId": "archetype",
+      "fallback": true,
+      "task": "book",
+      "entryAudience": "customer",
+      "customerTask": "Pick a service and an open date, then confirm a booking",
+      "staffTask": "Open or close dates and manage service prices and durations",
+      "arrange": "",
+      "interact": ""
+    }
+  },
+  "dependencies": {},
+  "conversationLog": [
+    {
+      "summary": "Initial generation: project-3e181b6a — create an saas app for beauty center in algeria, so costumer can pick a date for center services, an",
+      "timestamp": "2026-12-13T08:38:39.977Z"
+    }
+  ],
+  "turns": [],
+  "preferences": [],
+  "pendingClarification": null,
+  "clarifications": [],
+  "pendingModules": [],
+  "metadata": {
+    "createdAt": "2026-12-13T08:38:39.977Z",
+    "lastUpdated": "2026-12-13T08:38:52.602Z",
+    "projectName": "project-3e181b6a",
+    "platform": "react-native",
+    "originalPrompt": "create an saas app for beauty center in algeria, so costumer can pick a date for center services, and the center owner manage this dates and thier services ",
+    "generationSummary": "## project-3e181b6a - Production React Native App\n\n**App Type**: services (beauty center booking, Algeria)\n**Tech Stack**: Expo SDK ~57.0.28, React Native 0.86.3\n\n### Implemented Screens\n- `app/index.tsx` — Splash with mint blob, language choice, auth redirect\n- `app/(auth)/login.tsx` — Phone (+213) login with OTP step and email alternative\n- `app/(auth)/signup.tsx` — Sign up with role choice (customer or owner), OTP verification\n- `app/(tabs)/index.tsx` — Home: greeting header, search pill, next appointment card, quick actions, wilaya chips, date strip, nearby centers, score ring\n- `app/(tabs)/bookings.tsx` — Bookings list (Upcoming / Past for customers, appointments for owners)\n- `app/(tabs)/schedule.tsx` — Customer: calendar and favourites. Owner: weekly calendar, date and slot management, walk-ins\n- `app/(tabs)/profile.tsx` — Profile, language switch, notifications, owner links, logout\n- `app/center/[id].tsx` — Center detail, services, specialists, date strip, slot picker, booking summary\n- `app/booking/[id].tsx` — Booking detail, status timeline, reschedule, cancel, review, owner actions\n- `app/services.tsx` — Owner service catalogue: create, edit, archive\n\n### Key Files & Responsibilities\n- `types/index.ts` — Data models and status types\n- `constants/Colors.ts` — Palette (light and dark)\n- `constants/mockData.ts` — Algerian centers, services, specialists, bookings, seeded slots\n- `constants/i18n.ts` — Arabic / French / English strings\n- `store/useAuthStore.ts` — Auth with isInitializing / isSubmitting split\n- `store/useStore.ts` — Bookings, availability, services, favourites, reviews, notifications\n- `store/useLangStore.ts` — Language and RTL state\n- `utils/format.ts` — DZD, date and slot helpers\n- `components/ui/*` — Button, Card, Input, Avatar, Badge, Skeleton, EmptyState, ThemedText, ThemedView\n- `components/shared/*` — NextAppointmentCard, QuickActionsRow, ScoreRing, DateStrip, TimeSlotPills, StatusTimeline, BookingRow, CenterRow, TabBadge\n- `components/motion/*` — FadeIn, Pressable with spring, ParallaxHeader, useCountUp\n\n### Design Tokens Applied\n- Theme: Soft Clinical Mint (soft-clinical-mint)\n- Structure: greeting-avatar header with bell, no hero, docked tabs, white canvas\n- Colors: primary #2dd4bf, secondary #f0fdfa, accent #fdba74, text #1f2937\n- Typography: light and small system fonts, one tinted appointment card\n- Spacing/Radius: 24pt card radius, hairline gray-100 borders, shadow-sm, 20pt page padding\n\n### Important Patterns & Conventions\n- Zustand stores with async actions and try/catch, flat Supabase-ready rows with UUIDs from expo-crypto\n- Auth guard in root layout: isInitializing gates splash, redirect effect guarded\n- Real-time slot updates simulated via store subscription and a timer\n- Built-in Animated API and LayoutAnimation only, no reanimated\n- RTL via I18nManager-free layout direction flipping on `flexDirection` helpers\n\n### Implemented Features\n- Phone OTP and email login, role-based sign up, language switch (AR/FR/EN with RTL)\n- Browse centers by wilaya and category, search, favourites\n- Center detail with services, specialists, date strip, slot picker, multi-service booking\n- Cash-on-site payment with DZD totals, booking confirmation with reference code\n- Bookings list, detail, status timeline, reschedule, cancel with policy window, review after completion\n- Owner dashboard, weekly schedule, close dates, block time ranges, walk-ins, status actions\n- Owner service catalogue management\n- Reminder notifications scheduling and in-app notification list\n- Offline sync indicator\n\n### How to Run\n```bash\ncd project-3e181b6a\nnpm install\nnpx expo start\n```"
+  }
+}
