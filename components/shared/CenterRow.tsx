@@ -4,6 +4,7 @@ import type { Center } from '@/types';
 import { useTheme } from '@/hooks/useTheme';
 import { useT } from '@/store/useLangStore';
 import Card from '@/components/ui/Card';
+import PressableScale from '@/components/motion/PressableScale';
 import { categoryLabels } from '@/constants/i18n';
 
 const ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {

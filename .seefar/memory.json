@@ -433,11 +433,11 @@
       "updatedAt": "2026-12-13T08:38:52.599Z"
     },
     "components/shared/CenterRow.tsx": {
-      "description": "Card row showing a center's icon, name, category, wilaya, rating, price and favourite toggle.",
-      "hash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
-      "describedHash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
-      "analyzedHash": "893649ddb343b5ebb5a98a7fb08fc7fe84f95b17",
-      "source": "llm",
+      "description": "Added missing import of PressableScale",
+      "hash": "9d4d60e569fc3db98d080b4b9dc32323265c1763",
+      "describedHash": "9d4d60e569fc3db98d080b4b9dc32323265c1763",
+      "analyzedHash": "9d4d60e569fc3db98d080b4b9dc32323265c1763",
+      "source": "manual",
       "exports": [
         "CenterRow"
       ],
@@ -447,7 +447,7 @@
         "DZD"
       ],
       "route": null,
-      "updatedAt": "2026-12-13T08:38:52.599Z"
+      "updatedAt": "2026-12-13T08:45:51.511Z"
     },
     "components/shared/DateStrip.tsx": {
       "description": "Horizontal scrollable strip of date chips showing availability and closed days for selection.",
@@ -907,6 +907,19 @@
       "labels": [],
       "route": null,
       "updatedAt": "2026-12-13T08:38:52.599Z"
+    },
+    ".gitignore": {
+      "description": "asset file",
+      "hash": "c62b83b5c6b3802d3bddbc4c50cc3605d074f50f",
+      "describedHash": "c62b83b5c6b3802d3bddbc4c50cc3605d074f50f",
+      "analyzedHash": "c62b83b5c6b3802d3bddbc4c50cc3605d074f50f",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-13T08:45:17.669Z"
     }
   },
   "decisions": [],
@@ -1002,6 +1015,14 @@
     {
       "summary": "Initial generation: project-3e181b6a — create an saas app for beauty center in algeria, so costumer can pick a date for center services, an",
       "timestamp": "2026-12-13T08:38:39.977Z"
+    },
+    {
+      "summary": "Fixed the ReferenceError for PressableScale by adding the missing import in CenterRow.tsx.",
+      "timestamp": "2026-12-13T08:45:51.511Z"
+    },
+    {
+      "summary": "Fix this runtime error:\n[container] reference_error: ERROR  [ReferenceError: Pro… → 1 files written, 8 reasoning rounds",
+      "timestamp": "2026-12-13T08:45:54.797Z"
     }
   ],
   "turns": [],
@@ -1011,7 +1032,7 @@
   "pendingModules": [],
   "metadata": {
     "createdAt": "2026-12-13T08:38:39.977Z",
-    "lastUpdated": "2026-12-13T08:38:52.602Z",
+    "lastUpdated": "2026-12-13T08:45:54.849Z",
     "projectName": "project-3e181b6a",
     "platform": "react-native",
     "originalPrompt": "create an saas app for beauty center in algeria, so costumer can pick a date for center services, and the center owner manage this dates and thier services ",
